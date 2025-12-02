@@ -31,8 +31,8 @@ def init():
     game_world.add_object(common.boy, 1)
 
     for i in range(100):
-        x = random.randint(0, 1000)
-        y = random.randint(0, 1000)
+        x = random.randint(0, 1900)
+        y = random.randint(0, 1100)
         ball = Ball(x, y)
         game_world.add_object(ball, 1)
         game_world.add_collision_pair('boy:ball', common.boy, ball)
